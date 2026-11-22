@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import argcomplete
 import sys
 
 from waddle.colors import Color
@@ -69,6 +70,8 @@ def build_parser() -> argparse.ArgumentParser:
         help="Force remove a password",
     )
     unprotect_parser.add_argument("source_dir", help="Path to the lecture folder.")
+
+    argcomplete.autocomplete(parser)
 
     return parser
 
