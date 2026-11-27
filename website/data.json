@@ -1798,9 +1798,15 @@
               "date": "20.11.26",
               "desc": "Достаточные оценки. Информация Фишера. Экспоненциальные классы распределений.",
               "suffix": "11"
+            },
+            {
+              "name": "Лекция 12",
+              "date": "27.11.26",
+              "desc": "Энтропия. Доказательства свойств ОМП.",
+              "suffix": "12"
             }
           ],
-          "passwordHash": "B7c1I/xxYVJ0JkT4W63vPw==:5MsrxLvNkXWuLF7ZDYOtLfy677e2y+H7A0LuryRc578="
+          "passwordHash": "aNKaGmfeBd2jGFUHmJQLFw==:69kPmSQbSMSv+A+HSkGEN2OZghyPDMnRt1h2rfywcn0="
         },
         {
           "name": "Теория Функций Комплексного Переменного",
