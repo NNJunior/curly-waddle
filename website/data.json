@@ -1804,9 +1804,15 @@
               "date": "27.11.26",
               "desc": "Энтропия. Доказательства свойств ОМП.",
               "suffix": "12"
+            },
+            {
+              "name": "Лекция 13",
+              "date": "04.12.26",
+              "desc": "Доказали всякие теоремки. Доказательства вставил в наиболее логичные, по моему мнению, для этого места",
+              "suffix": "13"
             }
           ],
-          "passwordHash": "LxYjWMpUfvBXKThyHISIKA==:sapTURApyNjGnH7ih49j/aqFhYFhg6xHE6VOvgq/ONc="
+          "passwordHash": "SyKPmBPNPH1na/CyGzAA8w==:gopoNOp0QH99lIZyADxU7UZE4KwR6Oop/00LkEzdK10="
         },
         {
           "name": "Теория Функций Комплексного Переменного",
